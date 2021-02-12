@@ -37,7 +37,7 @@ Once you click you url will change and you need to extract the last part of the 
 
 # Send Slack Message
 
-The menu section has an extra column `reminder` wich has a send text, that will send a slack message to all employees.
+The menu section has an extra column `reminder` wich has a send text, that will send a slack message to all employees with his own personal url with todays menu.
 
 ![](https://github.com/VictorSalasNez/Backend-Test-Salas/blob/dev/imgs/Menu_Options.png)
 
