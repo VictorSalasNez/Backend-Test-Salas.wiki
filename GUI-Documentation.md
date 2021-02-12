@@ -1,19 +1,26 @@
 # Login
 
-# Create / Update
+![](https://github.com/VictorSalasNez/Backend-Test-Salas/blob/dev/imgs/Login_Page.png)
 
-## Meal
+# Main Page
 
-## Salad
+![](https://github.com/VictorSalasNez/Backend-Test-Salas/blob/dev/imgs/Main_page.png)
 
-## Dessert
+# Create
 
-## Lunch
+If you click on the `Menu` navigation bar on the top, you will see the next screen.
 
-## Menu
+![](https://github.com/VictorSalasNez/Backend-Test-Salas/blob/dev/imgs/Create_menu_lunch_meal.png)
 
-# Send Message
+Here you can see the full screen to create everything for a menu, there are 5 section. To create anything you hace to click on the blue button above every section. this will redirect you to the create page. There you have to fill the sections that will be showed in screen. an example is showed bellow.
 
+![](https://github.com/VictorSalasNez/Backend-Test-Salas/blob/dev/imgs/Update_meal.png)
+
+# Update
+
+Every item has a column of update if you click on the update buttom this will redirect to the update page will filled fields for the item that you selected for update. you can see an example bellow.
+
+![](https://github.com/VictorSalasNez/Backend-Test-Salas/blob/dev/imgs/Update_meal.png)
 
 # Employee
 
