@@ -22,7 +22,7 @@ Here you can see the full screen to create everything for a menu, there are 5 se
 Every item has a column of update if you click on the update buttom this will redirect to the update page will filled fields for the item that you selected for update.
 
 # Employee
-If you click on the employee buttom on the navigation bar this will show you 
+If you click on the `employee` buttom on the navigation bar this will show you 
 
 ![](https://github.com/VictorSalasNez/Backend-Test-Salas/blob/dev/imgs/Employee_page_list.png)
 
