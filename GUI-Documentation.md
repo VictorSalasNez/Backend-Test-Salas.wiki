@@ -5,6 +5,7 @@ Here you have to enter The user and passsword defined in the README of this proj
 
 # Main Page
 
+Here you can see two columns, the one on the left show you the orders for todays, and the columsn on the right show you the menus for the next days
 ![](https://github.com/VictorSalasNez/Backend-Test-Salas/blob/dev/imgs/Main_page.png)
 
 # Create
