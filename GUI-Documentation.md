@@ -28,6 +28,12 @@ If you click on the `employee` buttom on the navigation bar this will show you
 
 here you can edit/delete the information of all employee
 
+# Send Slack Message
+
+The menu section has an extra column `reminder` wich has a send text, that will send a slack message to all employees.
+
+![](https://github.com/VictorSalasNez/Backend-Test-Salas/blob/dev/imgs/Employee_page_list.png)
+
 # For Improvement
 
 * Don't allow create a menu for the same day
