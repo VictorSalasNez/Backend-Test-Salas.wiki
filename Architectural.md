@@ -2,7 +2,7 @@ The main framework use is Django, that is pre-installed with a SQL-lite Data Bas
 
 The design of the database is described in the Image bellow.
 
-![Diagram](https://drive.google.com/drive/u/0/folders/1Qq9uLWjQQSBhWa00R78U4RG-hL5smrCq)
+![](https://drive.google.com/drive/u/0/folders/1Qq9uLWjQQSBhWa00R78U4RG-hL5smrCq)
 
 
 There are X principal tables/models:
