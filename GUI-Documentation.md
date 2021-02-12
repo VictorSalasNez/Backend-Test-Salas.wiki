@@ -1,5 +1,6 @@
 # Login
 
+Here you have to enter The user and passsword defined in the README of this project
 ![](https://github.com/VictorSalasNez/Backend-Test-Salas/blob/dev/imgs/Login_Page.png)
 
 # Main Page
