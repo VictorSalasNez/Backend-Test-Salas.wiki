@@ -32,7 +32,7 @@ here you can edit/delete the information of all employee
 
 The menu section has an extra column `reminder` wich has a send text, that will send a slack message to all employees.
 
-![](https://github.com/VictorSalasNez/Backend-Test-Salas/blob/dev/imgs/Employee_page_list.png)
+![](https://github.com/VictorSalasNez/Backend-Test-Salas/blob/dev/imgs/Menu_Options.png)
 
 # For Improvement
 
