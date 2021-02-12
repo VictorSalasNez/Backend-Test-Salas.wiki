@@ -28,6 +28,13 @@ If you click on the `employee` buttom on the navigation bar this will show you
 
 here you can edit/delete the information of all employee
 
+## Create an Employee
+For createing a new employee you must go to the workspace and click on the app installed
+![](https://github.com/VictorSalasNez/Backend-Test-Salas/blob/dev/imgs/Search_app.png)
+
+Once you click you url will change and you need to extract the last part of the url path, in this example `D01MWMBK3J7`, this is the slack id
+![](https://github.com/VictorSalasNez/Backend-Test-Salas/blob/dev/imgs/Extract_id.png)
+
 # Send Slack Message
 
 The menu section has an extra column `reminder` wich has a send text, that will send a slack message to all employees.
