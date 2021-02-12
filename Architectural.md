@@ -1,5 +1,7 @@
 The main framework use is Django, that is pre-installed with a SQL-lite Data Base (). For the size of the problem we will use this DB, that can be upgrated to someone more scalable in the future.
 
+# Data Base Desing
+
 The design of the database is described in the Image bellow.
 
 ![](https://raw.githubusercontent.com/VictorSalasNez/Backend-Test-Salas/dev/imgs/DB.png)
@@ -37,3 +39,11 @@ There are X principal tables/models:
   * lunch    : lunch id selected
   * employee : employee ID 
   * comment  : comment's for the lunch
+
+
+# For Improvement
+
+Some of the improvement are:
+
+* Add a Company table to add with their token App.
+  * once this is added, add a row to Employee that say which company belongs.
