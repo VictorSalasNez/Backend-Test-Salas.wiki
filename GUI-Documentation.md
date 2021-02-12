@@ -29,7 +29,7 @@ If you click on the `employee` buttom on the navigation bar this will show you
 here you can edit/delete the information of all employee
 
 ## Create an Employee
-For createing a new employee you must go to the workspace and click on the app installed
+For createing a new employee you must go to the workspace and click on the app installed (see README for more information abour how to create an app)
 ![](https://github.com/VictorSalasNez/Backend-Test-Salas/blob/dev/imgs/Search_app.png)
 
 Once you click you url will change and you need to extract the last part of the url path, in this example `D01MWMBK3J7`, this is the slack id
